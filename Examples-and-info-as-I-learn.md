@@ -1,1 +1,3 @@
-Welcome to the Angular-Examples wiki!
+app.component.css
+
+Holds the style sheets for the app.component
